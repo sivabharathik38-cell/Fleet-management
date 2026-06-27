@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Announcement & Bus Info</title>
+    <link rel="stylesheet" href="Anno.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="Header">
+        <img src="1000102742.jpg" class="logo" alt="Logo"/>
+        <div class="Name">NPR GROUP OF INSTITUTIONS</div>
+        <button class="login-btn">LOG-IN/SIGN-UP</button>
+    </div>
+
+    <!-- Main Image -->
+    <div class="a">
+        <img src="./images/engg.jpg" height="752px" width="1340px" alt="Fleet Telematics"/>
+    </div>
+
+    <!-- Navigation Menu -->
+    <div class="Lower">
+        <ul class="menu">
+            <li><a href="Home.html">HOME</a></li>
+            <li><a href="About.html">ABOUT</a></li>
+            <li><a href="Location.html">LOCATION</a></li>
+            <li><a href="Anno.html">ANNOUNCEMENT</a></li>
+            <li><a href="Contact.html">CONTACT</a></li>
+        </ul>
+    </div>
+
+    <!-- Announcement Box (Left Side) -->
+    <div class="announcement-box" id="announcementBox">
+        <div class="announcement-header">ANNOUNCEMENT</div>
+        <p id="announcementText">Your message here! This is an announcement box.</p>
+    </div>
+
+    <!-- Announcement Form (Left Side) -->
+    <div class="announcement-form">
+        <input type="text" id="announcementInput" placeholder="Enter new announcement">
+        <button onclick="updateAnnouncement()">Update Announcement</button>
+    </div>
+
+    <!-- Bus Information Box (Right Side) -->
+    <div class="bus-info-box">
+        <h2>Bus Arrival & Departure Timings</h2>
+        <p><strong>Morning:</strong> 8:00 AM - 9:00 AM</p>
+        <p><strong>Evening:</strong> 4:30 PM - 5:30 PM</p>
+        <h3>College Bus Rules:</h3>
+        <ul>
+            <li>Students must carry their bus passes.</li>
+            <li>Maintain discipline and avoid loud noise.</li>
+            <li>No standing while the bus is moving.</li>
+            <li>Follow the instructions of the bus in-charge.</li>
+        </ul>
+    </div>
+
+    <script src="Anno.js"></script>
+
+</body>
+</html>

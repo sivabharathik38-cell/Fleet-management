@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Logo and Name</title>
+    <link rel="stylesheet" href="About.css">
+
+</head>
+<body>
+    <div class="Header">
+        <img src="1000102742.jpg" class="logo" alt="Logo"/>
+        <div class="Name">
+            NPR GROUP OF INSTITUTIONS
+        </div>
+        <button class="login-btn">LOG-IN/SIGN-UP</button>
+    </div>
+    
+    <div class="a">
+        <img src="./images/engg.jpg" height="752px" width="1340px" alt="Fleet Telematics"/>
+    </div>
+    
+    <div class="Lower">
+        <ul class="menu">
+            <li>
+                <a href="Home.html">HOME</a>
+            </li>
+            <li>
+                <a href="About.html">ABOUT</a>
+            </li>
+            <li>
+                <a href="Location.html">LOCATION</a>
+            </li>
+            <li><a href="Anno.html">ANNOUNCEMENT</a></li>
+            <li><a href="Contact.html">CONTACT</a></li>
+        </ul>
+   </div> 
+    <div class="box-container">
+        <div class="box">
+            <div class="bar">
+                <span class="icon">🚌</span>
+                <span class="text">Number of Buses</span>
+                <span class="count" id="busCount">?</span>
+            </div>
+            <div class="bar">
+                <span class="icon">👨‍🎓</span>
+                <span class="text">Number of Students</span>
+                <span class="count" id="studentCount">?</span>
+            </div>
+            <div class="bar">
+                <span class="icon">💺</span>
+                <span class="text">Number of Seats</span>
+                <span class="count" id="seatCount">?</span>
+            </div>
+            <button onclick="showCounts()">Show Count</button>
+            </div>
+        <div class="wheels">
+            <div class="wheel"></div>
+            <div class="wheel"></div>
+        </div>
+    </div>
+    <div class="grid-container">
+        <img src="./images/arts.jpg"  onclick="enlargeImage(this)" alt="Image 1">
+        <img src="./images/engg.jpg" onclick="enlargeImage(this)" alt="Image 2" >
+        <img src="./images/front.jpeg" onclick="enlargeImage(this)" alt="Image 3">
+        <img src="./images/ground.jpg" onclick="enlargeImage(this)" alt="Image 4"  >
+        <img src="./images/main.jpeg" onclick="enlargeImage(this)" alt="Image 5">
+        <img src="./images/nursing.jpg" onclick="enlargeImage(this)" alt="Image 6" >
+        <img src="./images/poly.jpg" onclick="enlargeImage(this)" alt="Image 7" >
+        <img src="./images/Rareblock.jpeg" onclick="enlargeImage(this)" alt="Image 8">
+        <img src="./images/SIDE VIEW.jpg" onclick="enlargeImage(this)" alt="Image 9">
+    </div>
+    <div class="popup" id="popup" onclick="closepopup()">
+        <img id="popup-img" src="" alt="Enlarged Image">
+    </div>
+    <script src="About.js"></script>
+</body>
+</html>

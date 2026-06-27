@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Varsha</title>
+    <link rel="stylesheet" href="Home.css">
+</head>
+<body>
+    <div class="Header">
+        <img src="1000102742.jpg" class="logo" alt="Logo"/>
+        <div class="Name">
+            NPR GROUP OF INSTITUTIONS
+        </div>
+        <button class="login-btn">LOG-IN/SIGN-UP</button>
+    </div>
+    
+    <div class="a">
+        <img src="./images/engg.jpg" height="752px" width="1340px" alt="Fleet Telematics"/>
+    </div>
+    
+    <div class="Lower">
+        <ul class="menu">
+            <li>
+                <a href="Home.html">HOME</a>
+            </li>
+            <li>
+                <a href="About.html">ABOUT</a>
+            </li>
+            <li>
+                <a href="Location.html">LOCATION</a>
+            </li>
+            <li><a href="Anno.html">ANNOUNCEMENT</a></li>
+            <li><a href="Contact.html">CONTACT</a></li>
+        </ul>
+    </div>
+ <!-- Navigation Bar with Search -->
+ <div class="nav-bar">
+    <input type="text" id="searchBar" placeholder="🔍 Search Bus Number..." onkeyup="searchBus()">
+</div>
+
+<!-- Bus-Themed Scrollable Section -->
+<div class="bus-container">
+    <div class="bus-shape">
+        <div class="bus-header">
+            <img src="1000102742.jpg" alt="Bus Icon" class="bus-icon">
+            <h2>City Bus</h2>
+        </div>
+        <ul id="busList">
+            <li onclick="showBusDetails(101)">101</li>
+            <li onclick="showBusDetails(102)">102</li>
+            <li onclick="showBusDetails(103)">103</li>
+            <li onclick="showBusDetails(104)">104</li>
+            <li onclick="showBusDetails(105)">105</li>
+            <li onclick="showBusDetails(106)">106</li>
+            <li onclick="showBusDetails(107)">107</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Modal Popup for Bus Details -->
+<div id="busModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2>🚌 Bus Details</h2>
+        <p><strong>Bus Number:</strong> <span id="busNumber"></span></p>
+        <p><strong>Driver Name:</strong> <span id="driverName"></span></p>
+        <p><strong>Route:</strong> <span id="busRoute"></span></p>
+    </div>
+</div>
+
+<script src="Home.js"></script>
+
+</body>
+</html>

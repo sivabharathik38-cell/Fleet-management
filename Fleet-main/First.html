@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sathiya</title>
+    <link rel="stylesheet" href="First.css">
+</head>
+<body>
+    <div class="Header">
+        <img src="1000102742.jpg" class="logo" alt="Logo"/>
+        <div class="Name">
+            NPR GROUP OF INSTITUTIONS
+        </div>
+        <button class="login-btn" onclick="location.href='login.html'">LOG-IN/SIGN-UP</button>
+         
+</div>
+
+    </div>
+    
+    <div class="a">
+        <img src="./images/engg.jpg" height="752px" width="1340px" alt="Fleet Telematics"/>
+    </div>
+    
+    <div class="Lower">
+        <ul class="menu">
+            <li>
+                <a href="Home.html">HOME</a>
+            </li>
+            <li>
+                <a href="About.html">ABOUT</a>
+            </li>
+            <li>
+                <a href="Location.html">LOCATION</a>
+            </li>
+            <li><a href="Anno.html">ANNOUNCEMENT</a></li>
+            <li><a href="Contact.html">CONTACT</a></li>
+        </ul>
+   </div> 
+<div class="carousel-container">
+    <div class="carousel-images">
+        <img src="./images/SIDE VIEW.jpg" alt="Image 2">
+        <img src="./images/ground.jpg" alt="Image 3">
+        <img src="./images/poly.jpg" alt="Image 4">
+        <img src="./images/arts.jpg" alt="Image 5">
+        <img src="./images/nursing.jpg" alt="Image 6">
+    </div>
+    <button class="carousel-button prev" onclick="moveSlide(-1)">&#10094;</button>
+    <button class="carousel-button next" onclick="moveSlide(1)">&#10095;</button>
+</div>
+
+<script>
+    let currentIndex = 0;
+
+    function moveSlide(direction) {
+        const images = document.querySelector('.carousel-images');
+        const totalImages = document.querySelectorAll('.carousel-images img').length;
+        currentIndex += direction;
+
+        if (currentIndex < 0) {
+            currentIndex = totalImages - 1;
+        } else if (currentIndex >= totalImages) {
+            currentIndex = 0;
+        }
+
+        images.style.transform = `translateX(-${currentIndex * 600}px)`;/* Adjust the transform based on width */
+    }
+</script>
+
+</body>
+</html>

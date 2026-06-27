@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback Form</title>
+  <link rel="stylesheet" href="Contact.css">
+</head>
+<body>
+    <div class="Header">
+        <img src="1000102742.jpg" class="logo" alt="Logo"/>
+        <div class="Name">
+            NPR GROUP OF INSTITUTIONS
+        </div>
+        <button class="login-btn">LOG-IN/SIGN-UP</button>
+    </div>
+    
+    <div class="a">
+        <img src="./images/engg.jpg" height="752px" width="1340px" alt="Fleet Telematics"/>
+    </div>
+    
+    <div class="Lower">
+        <ul class="menu">
+            <li>
+                <a href="Home.html">HOME</a>
+            </li>
+            <li>
+                <a href="About.html">ABOUT</a>
+            </li>
+            <li>
+                <a href="Location.html">LOCATION</a>
+            </li>
+            <li><a href="Anno.html">ANNOUNCEMENT</a></li>
+            <li><a href="Contact.html">CONTACT</a></li>
+        </ul>
+   </div> 
+  <div class="container">
+    <!-- Feedback Form -->
+    <div class="feedback-form">
+      <h2>Feedback Form</h2>
+      <form id="feedbackForm">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="regNo">Registration Number:</label>
+        <input type="text" id="regNo" name="regNo" required>
+
+        <label for="busNo">Bus Number:</label>
+        <select id="busNo" name="busNo" required>
+          <option value="">Select Bus Number</option>
+          <!-- Add 100 bus numbers dynamically using JavaScript -->
+        </select>
+
+        <label for="feedback">Feedback:</label>
+        <textarea id="feedback" name="feedback" rows="4" required></textarea>
+
+        <label>Rating:</label>
+        <div class="star-rating">
+          <span class="star" data-value="1">&#9733;</span>
+          <span class="star" data-value="2">&#9733;</span>
+          <span class="star" data-value="3">&#9733;</span>
+          <span class="star" data-value="4">&#9733;</span>
+          <span class="star" data-value="5">&#9733;</span>
+        </div>
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+    <!-- Manager Details -->
+    <div class="manager-details">
+      <img src="./images/empty.jpg" alt="Manager Photo">
+      <h3>Contact Manager</h3>
+      <p>Name: John Doe</p>
+      <p>Email: john.doe@example.com</p>
+      <p>Phone: +123 456 7890</p>
+    </div>
+  </div>
+
+  <!-- Dark/Light Mode Toggle -->
+  <button id="modeToggle">Toggle Dark Mode</button>
+
+  <script src="Contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,334 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s, color 0.3s;
+  }
+  .container {
+    display: flex;
+    padding: 20px;
+    
+  }
+  
+  
+  .feedback-form {
+    flex: 1;
+    margin-right: 20px;
+  }
+  
+  .manager-details {
+    width: 300px;
+    text-align: center;
+    padding: 20px;
+    border-left: 2px solid #ccc;
+  }
+  
+  .manager-details img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+  }
+  
+  /* Form Styles */
+  label {
+    display: block;
+    margin-top: 10px;
+  }
+  
+  input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  button[type="submit"] {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  button[type="submit"]:hover {
+    background-color: #0056b3;
+  }
+  
+  /* Star Rating Styles */
+  .star-rating {
+    margin-top: 10px;
+  }
+  
+  .star {
+    font-size: 24px;
+    color: #ccc;
+    cursor: pointer;
+    transition: color 0.2s;
+  }
+  
+  .star.active, .star:hover {
+    color: #ffcc00;
+  }
+  
+  /* Dark Mode Styles */
+  body.dark-mode {
+    background-color: #333;
+    color: #fff;
+  }
+  
+  body.dark-mode .manager-details {
+    border-left-color: #555;
+  }
+  
+  body.dark-mode input, body.dark-mode select, body.dark-mode textarea {
+    background-color: #444;
+    color: #fff;
+    border-color: #555;
+  }
+  
+  body.dark-mode button[type="submit"] {
+    background-color: #555;
+  }
+  
+  body.dark-mode button[type="submit"]:hover {
+    background-color: #777;
+  }
+  
+  /* Mode Toggle Button */
+  #modeToggle {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  #modeToggle:hover {
+    background-color: #0056b3;
+  }
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.Header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #c8ddec;
+    position: relative;
+   
+}
+
+.logo {
+    height: 100px;
+    width: 120px;
+}
+
+.Name {
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.login-btn {
+    background-color: #d9ff00;
+    color: rgb(17, 17, 17);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 30px;
+    cursor: grab;
+    font-size: 16px;
+}
+
+.login-btn:hover {
+    
+    background-color: #0080b3;
+}
+
+ul, li {
+    display: flex;
+    justify-content: space-evenly;
+    font-family: Arial, sans-serif;
+    font-size: medium;   
+    list-style-type: none;
+}
+
+.menu li:hover {
+    color: rgb(2, 20, 71);
+    font-size: 18px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.a {
+    position: relative;
+    
+}
+
+.Lower {
+     
+    color: rgb(17, 17, 17);
+    text-align: center;
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(206, 241, 243, 0.1);
+    position: absolute;
+    width: 100%;
+    top:16%;
+    font-weight: bold;
+    
+}
+
+.menu li {
+    margin: 0 15px;
+    position: relative;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    background-color: #fff;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+ul li:hover {
+    background-color: #f39c12;
+}
+
+.a {
+    position: fixed;  /* Keeps the background fixed */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh; /* Cover full screen */
+    z-index: 1; /* Keep it below the form */
+}
+
+.a img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+/* Keep Header and Lower Navigation Unaffected */
+.Header, .Lower {
+    position: relative;
+    z-index: 3;
+}
+/* Feedback Form Container */
+.container {
+    position: absolute;
+    top: 200px; /* Adjust as needed */
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2; /* Ensure it's above the background image */
+    background: rgba(255, 255, 255, 0.95); /* Semi-transparent for better readability */
+    padding: 15px; /* Reduce padding */
+    width: 40%; /* Reduce width */
+    max-width: 800px; /* Set max width */
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    
+   
+}
+
+/* Reduce input field sizes */
+input, select, textarea {
+    font-size: 14px;
+    padding: 8px;
+}
+
+/* Reduce button size */
+button[type="submit"] {
+    padding: 8px 15px;
+    font-size: 14px;
+}
+/* Media Queries for Responsive Design */
+
+/* For tablets and small screens */
+@media (max-width: 1024px) {
+  .Name {
+      font-size: 40px;
+  }
+  .login-btn {
+      font-size: 14px;
+      padding: 8px 16px;
+  }
+  .container {
+      width: 60%;
+      top: 150px;
+  }
+}
+
+/* For mobile devices */
+@media (max-width: 768px) {
+  .Header {
+      flex-direction: column;
+      text-align: center;
+  }
+  .Name {
+      font-size: 30px;
+  }
+  .login-btn {
+      width: 100%;
+      margin-top: 10px;
+  }
+  .Lower {
+      position: relative;
+      top: auto;
+  }
+  .menu {
+      flex-direction: column;
+      padding: 0;
+  }
+  .menu li {
+      text-align: center;
+      padding: 10px;
+  }
+  .container {
+      width: 80%;
+      top: 100px;
+  }
+}
+
+/* For very small screens */
+@media (max-width: 480px) {
+  .Name {
+      font-size: 24px;
+  }
+  .container {
+      width: 90%;
+      padding: 10px;
+  }
+  input, select, textarea {
+      font-size: 12px;
+      padding: 6px;
+  }
+  button[type="submit"] {
+      font-size: 12px;
+      padding: 6px 12px;
+  }
+}

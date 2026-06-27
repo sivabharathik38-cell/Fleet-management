@@ -1,0 +1,241 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.Header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #c8ddec;
+    position: relative;
+   
+}
+
+.logo {
+    height: 100px;
+    width: 120px;
+}
+
+.Name {
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.login-btn {
+    background-color: #d9ff00;
+    color: rgb(17, 17, 17);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 30px;
+    cursor: grab;
+    font-size: 16px;
+}
+
+.login-btn:hover {
+    
+    background-color: #0080b3;
+}
+
+ul, li {
+    display: flex;
+    justify-content: space-evenly;
+    font-family: Arial, sans-serif;
+    font-size: medium;   
+    list-style-type: none;
+}
+
+.menu li:hover {
+    color: rgb(2, 20, 71);
+    font-size: 18px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.a {
+    position: relative;
+    
+}
+
+.Lower {
+     
+    color: rgb(17, 17, 17);
+    text-align: center;
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(206, 241, 243, 0.1);
+    position: absolute;
+    width: 100%;
+    top:16%;
+    font-weight: bold;
+    
+}
+
+.menu li {
+    margin: 0 15px;
+    position: relative;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+.carousel-container {
+    width:600px; /* Width of the carousel */
+    height: 400px; /* Height of the carousel */
+    overflow: hidden; /* Hides images that are out of view */
+    position: relative; /* For positioning the buttons inside the container */
+    
+    position: absolute;
+    bottom: 2%;
+    left: 30%;
+}
+
+.carousel-images {
+    display: flex; /* Align images horizontally */
+    transition: transform 0.5s ease-in-out; /* Smooth transition when moving images */
+}
+
+.carousel-images img {
+    width: 600px; /* Set width of each image */
+    height: 400px; 
+    
+}
+/* Button Styles */
+.carousel-button {
+    position: absolute; 
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 30px; 
+    color: rgb(12, 12, 12);
+    background-color:bisque;
+    border: none; 
+    padding: 10px; 
+    cursor: pointer; 
+}
+
+/* Left button positioning */
+.prev {
+    left: 10px; 
+}
+
+/* Right button positioning */
+.next {
+    right: 10px; 
+}
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    background-color: #fff;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+ul li:hover {
+    background-color: #f39c12;
+}
+/* MEDIA QUERIES FOR RESPONSIVENESS */
+
+/* Tablets (max-width: 1024px) */
+@media (max-width: 1024px) {
+    .Name {
+        font-size: 35px;
+    }
+
+    .carousel-container {
+        width: 90%;
+        left: 5%;
+        bottom: 5%;
+    }
+
+    .carousel-images img {
+        width: 100%;
+        height: auto;
+    }
+
+    .login-btn {
+        font-size: 14px;
+        padding: 8px 16px;
+    }
+}
+
+/* Mobile Devices (max-width: 768px) */
+@media (max-width: 768px) {
+    .Header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .Name {
+        font-size: 30px;
+    }
+
+    .menu {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .Lower {
+        position: relative;
+        top: 0;
+        padding: 10px;
+    }
+
+    .carousel-container {
+        width: 100%;
+        left: 0;
+        height: auto;
+        bottom: 5%;
+    }
+
+    .carousel-images img {
+        width: 100%;
+        height: auto;
+    }
+
+    .carousel-button {
+        font-size: 24px;
+        padding: 8px;
+    }
+}
+
+/* Small Mobile Devices (max-width: 480px) */
+@media (max-width: 480px) {
+    .Name {
+        font-size: 24px;
+    }
+
+    .login-btn {
+        font-size: 14px;
+        padding: 6px 12px;
+    }
+
+    .menu {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .carousel-container {
+        width: 100%;
+        left: 0;
+        height: auto;
+    }
+
+    .carousel-images img {
+        width: 100%;
+        height: auto;
+    }
+
+    .carousel-button {
+        font-size: 20px;
+        padding: 6px;
+    }
+}

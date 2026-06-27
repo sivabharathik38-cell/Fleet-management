@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Tracking System</title>
+    <link rel="stylesheet" href="dummy.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="Header">
+        <img src="1000102742.jpg" class="logo" alt="Logo"/>
+        <div class="Name">NPR GROUP OF INSTITUTIONS</div>
+        <button class="login-btn">LOG-IN/SIGN-UP</button>
+    </div>
+
+    <!-- Navigation Bar -->
+    <div class="Lower">
+        <ul class="menu">
+            <li><a href="Home.html">HOME</a></li>
+            <li><a href="About.html">ABOUT</a></li>
+            <li><a href="Location.html">LOCATION</a></li>
+            <li><a href="Anno.html">ANNOUNCEMENT</a></li>
+            <li>CONTACT</li>
+        </ul>
+    </div> 
+
+    <!-- Main Container (Bus List & Map) -->
+    <div class="container">
+        
+        <!-- Sidebar (Bus List) -->
+        <aside class="sidebar">
+            <h2>Bus List</h2>
+            <ul id="busList">
+                <li onclick="selectBus(1)">Bus No. 1 (Madurai Periyar Nilaiyum)</li>
+                <li onclick="selectBus(2)">Bus No. 2 (Dindigul Bus Stand)</li>
+                <li onclick="selectBus(3)">Bus No. 3 (Vedasandur)</li>
+                <li onclick="selectBus(4)">Bus No. 4 (Melur)</li>
+                <li onclick="selectBus(5)">Bus No. 5 (Batlagundu)</li>
+                <li onclick="selectBus(6)">Bus No. 6 (Gopalpatti)</li>
+            </ul>
+
+            <!-- Toggle Satellite Button -->
+            <button id="toggleSatellite" onclick="toggleSatellite()">Toggle Satellite View</button>
+
+            <!-- Information Bar -->
+            <div class="info-bar">
+                <p><strong>From:</strong> NPR College, Natham</p>
+                <p id="to"><strong>To:</strong> --</p>
+                <p id="latlng"><strong>Lat, Lon:</strong> --</p>
+                <p id="distance"><strong>Distance:</strong> -- km</p>
+                <p id="eta"><strong>ETA:</strong> -- min</p>
+            </div>
+        </aside>
+
+        <!-- Map Display -->
+        <main id="map"></main>
+
+    </div>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="dummy.js"></script>
+</body>
+</html>

@@ -1,0 +1,304 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.Header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #c8ddec;
+    position: relative;
+    
+}
+
+.logo {
+    height: 100px;
+    width: 120px;
+}
+
+.Name {
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.login-btn {
+    background-color: #d9ff00;
+    color: rgb(17, 17, 17);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 30px;
+    cursor: grab;
+    font-size: 16px;
+}
+
+.login-btn:hover {
+    
+    background-color: #0080b3;
+}
+
+ul, li {
+    display: flex;
+    justify-content: space-evenly;
+    font-family: Arial, sans-serif;
+    font-size: medium;   
+    list-style-type: none;
+}
+
+.menu li:hover {
+    color: rgb(2, 20, 71);
+    font-size: 18px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.a {
+    position: relative;
+    
+}
+
+.Lower {
+     
+    color: rgb(17, 17, 17);
+    text-align: center;
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(206, 241, 243, 0.1);
+    position: absolute;
+    width: 100%;
+    top:16%;
+    font-weight: bold;
+    
+}
+
+.menu li {
+    margin: 0 15px;
+    position: relative;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+
+/* Navigation Bar */
+.nav-bar {
+    background-color: #333;
+    padding: 15px;
+    text-align: left;
+    position: absolute;
+    left:70px;
+    bottom: 400px;
+}
+
+.nav-bar input {
+    padding: 10px;
+    width: 300px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* Bus-Themed Scroll Section */
+.bus-container {
+   
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 50px;
+        position: absolute;
+        top: 250px;
+        left: 20%;
+        transform: translateX(-50%);
+        width: 500px; 
+        border-radius: 10%;
+        background-color: rgba(255, 204, 0, 0.5); /* Transparent yellow */
+        border: #333;
+    
+}
+
+.bus-shape {
+    
+    width: 500px; 
+    
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+   
+}
+
+.bus-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bus-icon {
+    width: 50px;
+    margin-right: 10px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    background-color: #fff;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+ul li:hover {
+    background-color: #f39c12;
+}
+
+/* Modal Popup */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+    background-color: white;
+    margin: 15% auto;
+    padding: 20px;
+    width: 50%;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.close {
+    float: right;
+    font-size: 30px;
+    cursor: pointer;
+}
+/* Centering the search bar */
+
+.nav-bar {
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 180px;  
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    background: none;
+}
+
+/* Search Bar Styling */
+#searchBar {
+    padding: 12px;
+    width: 350px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 2px solid #0080b3; /* Light border */
+    outline: none;
+    background-color: white; /* White background */
+    color: black;
+}
+#searchBar {
+    transition: border-color 0.3s ease-in-out;
+}
+#searchBar:focus {
+    border-color: #005f7f; /* Darker border on focus */
+}
+/* Media Queries for Responsive Design */
+
+/* For tablets and small screens */
+@media (max-width: 1024px) {
+    .Name {
+        font-size: 40px;
+    }
+    .login-btn {
+        font-size: 14px;
+        padding: 8px 16px;
+    }
+    .container {
+        width: 60%;
+        top: 150px;
+    }
+    .bus-container {
+        width: 80%;
+        left: 10%;
+    }
+}
+
+/* For mobile devices */
+@media (max-width: 768px) {
+    .Header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .Name {
+        font-size: 30px;
+    }
+    .login-btn {
+        width: 100%;
+        margin-top: 10px;
+    }
+    .Lower {
+        position: relative;
+        top: auto;
+    }
+    .menu {
+        flex-direction: column;
+        padding: 0;
+    }
+    .menu li {
+        text-align: center;
+        padding: 10px;
+    }
+    .container {
+        width: 80%;
+        top: 100px;
+    }
+    .bus-container {
+        width: 90%;
+        left: 5%;
+    }
+    .nav-bar input {
+        width: 80%;
+    }
+}
+
+/* For very small screens */
+@media (max-width: 480px) {
+    .Name {
+        font-size: 24px;
+    }
+    .container {
+        width: 90%;
+        padding: 10px;
+    }
+    input, select, textarea {
+        font-size: 12px;
+        padding: 6px;
+    }
+    button[type="submit"] {
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+    .bus-container {
+        width: 95%;
+        left: 2.5%;
+    }
+    .nav-bar input {
+        width: 90%;
+    }
+}
+
+
